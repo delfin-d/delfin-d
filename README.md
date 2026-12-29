@@ -1,6 +1,6 @@
 ### Hey there 👋
 
-I'm Delfin, a Full Stack Developer based in Marthandam, Tamil Nadu, India.
+I'm Delfin, a Full Stack Developer based in India.
 
 I mostly build web apps with React.js on the front end and Python with Django on the back end. I also build and customize WordPress and WooCommerce websites.
 
